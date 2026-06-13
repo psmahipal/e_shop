@@ -33,6 +33,11 @@ Add Association(Models)
 For run the postgresql
 $env:Path += ";C:\Program Files\PostgreSQL\18\bin"
 psql --version
+rails dbconsole
+password: admin123
 
 parmanent setup for postgesql
 https://chatgpt.com/c/6a2967f7-e454-8323-abfe-2f542d3c78f5
+
+Controller Generate
+rails g controller Products
